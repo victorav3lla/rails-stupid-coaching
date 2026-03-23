@@ -1,0 +1,11 @@
+<%# The answer.html.erb will display the question you ask your coach as well as the coach’s answer. %>
+  <h1>Stupid Coaching</h1>
+  <div class="conversation">
+    <p class="question" style="font-style: italic;">- You</p>
+    <p class="answer"><%= @answer %></p>
+  </div>
+  <div class="conversation">
+    <p class="question"><%= @question %></p>
+    <p class="question " style="font-style: italic;">- Your coach</p>
+  </div>
+  <p id="ask-link"><%= link_to 'Ask a new question', ask_path %></p>
